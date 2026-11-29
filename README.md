@@ -177,3 +177,6 @@ npm.cmd exec -w @weather/web -- vite preview --host 127.0.0.1 --port 4173 --stri
 
 ## Pasandole el repo de git hub: lo subió a mi repositorio solo dandole la orden
 ![img_9.png](img_9.png)
+
+## Consumo final desde que se inicio la solicitud de la creción del proyecto hasta el último commit
+![img_10.png](img_10.png)
