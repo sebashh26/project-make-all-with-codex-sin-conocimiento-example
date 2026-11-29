@@ -1,0 +1,15 @@
+{
+  "name": "weather-panel",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev -w @weather/api\" \"npm run dev -w @weather/web\"",
+    "db:setup": "npm run db:setup -w @weather/api",
+    "build": "npm run build -w @weather/web"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2"
+  }
+}
