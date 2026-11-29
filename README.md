@@ -175,5 +175,5 @@ npm.cmd exec -w @weather/web -- vite preview --host 127.0.0.1 --port 4173 --stri
 9. ![img_8.png](img_8.png)
 
 
-## Pasandole el repo de git hub: lo subio a mi repositorio solo dandole la oreden
+## Pasandole el repo de git hub: lo subió a mi repositorio solo dandole la orden
 ![img_9.png](img_9.png)
