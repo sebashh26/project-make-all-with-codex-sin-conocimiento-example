@@ -173,3 +173,7 @@ npm.cmd exec -w @weather/web -- vite preview --host 127.0.0.1 --port 4173 --stri
 7. ![img_6.png](img_6.png)
 8. agregar botón de cambio de tema: ![img_7.png](img_7.png)
 9. ![img_8.png](img_8.png)
+
+
+## Pasandole el repo de git hub: lo subio a mi repositorio solo dandole la oreden
+![img_9.png](img_9.png)
